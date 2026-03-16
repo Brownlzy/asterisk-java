@@ -40,6 +40,8 @@ public class AorDetail extends ResponseEvent {
     private int totalContacts;
     private int contactsRegistered;
     private String endpointName;
+    private Boolean qualify2xxOnly;
+    private Boolean removeUnavailable;
 
     public String getObjectType() {
         return objectType;
@@ -185,4 +187,19 @@ public class AorDetail extends ResponseEvent {
         this.endpointName = endpointName;
     }
 
+    public Boolean getQualify2xxOnly() {
+        return qualify2xxOnly;
+    }
+
+    public void setQualify2xxOnly(Boolean qualify2xxOnly) {
+        this.qualify2xxOnly = qualify2xxOnly;
+    }
+
+    public Boolean getRemoveUnavailable() {
+        return removeUnavailable;
+    }
+
+    public void setRemoveUnavailable(Boolean removeUnavailable) {
+        this.removeUnavailable = removeUnavailable;
+    }
 }

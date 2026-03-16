@@ -95,7 +95,9 @@ public class EventAttributesHelper {
                 } else {
                     logger.warn("Unable to set property '" + entry.getKey() + "' to '" + entry.getValue() + "' on "
                         + target.getClass().getName()
-                        + ": no setter. Please report at https://github.com/asterisk-java/asterisk-java/issues");
+                        + ": no setter("
+                        + setterName
+                        + "). Please report at https://github.com/asterisk-java/asterisk-java/issues");
 
                     for (Map.Entry<String, Object> entry2 : attributes.entrySet()) {
                         logger.debug("Key: " + entry2.getKey() + " Value: " + entry2.getValue());

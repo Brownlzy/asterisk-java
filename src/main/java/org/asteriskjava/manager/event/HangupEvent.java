@@ -34,6 +34,7 @@ public class HangupEvent extends AbstractChannelStateEvent {
     private String causeTxt;
     private String language;
     private String linkedId;
+    private Integer techCause;
 
     public HangupEvent(Object source) {
         super(source);
@@ -92,6 +93,14 @@ public class HangupEvent extends AbstractChannelStateEvent {
 
     public void setLinkedId(String linkedId) {
         this.linkedId = linkedId;
+    }
+
+    public Integer getTechCause() {
+        return techCause;
+    }
+
+    public void setTechCause(Integer techCause) {
+        this.techCause = techCause;
     }
 
     @Override

@@ -34,6 +34,7 @@ public class ContactStatusDetail extends ResponseEvent {
     private String path;
     private int qualifyFrequency;
     private Float qualifyTimeout;
+    private Boolean qualify2xxOnly;
 
     public String getAor() {
         return aor;
@@ -163,4 +164,11 @@ public class ContactStatusDetail extends ResponseEvent {
         this.roundtripUsec = roundtripUsec;
     }
 
+    public Boolean isQualify2xxOnly() {
+        return qualify2xxOnly;
+    }
+
+    public void setQualify2xxOnly(Boolean qualify2xxOnly) {
+        this.qualify2xxOnly = qualify2xxOnly;
+    }
 }

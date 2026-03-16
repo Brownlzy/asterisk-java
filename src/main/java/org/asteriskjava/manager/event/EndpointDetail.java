@@ -157,6 +157,25 @@ public class EndpointDetail extends ResponseEvent {
     private String deviceState;
     private String activeChannels;
     private Boolean ignore183withoutsdp;
+    private String incomingCallOfferPref;
+    private String codecPrefsIncomingAnswer;
+    private String codecPrefsOutgoingAnswer;
+    private String overlapContext;
+    private String redirectMethod;
+    private String codecPrefsIncomingOffer;
+    private String securityNegotiation;
+    private String tenantId;
+    private String geolocOutgoingCallProfile;
+    private String outgoingCallOfferPref;
+    private Boolean sendAoc;
+    private Boolean sendHistoryInfo;
+    private Boolean t38BindUdpTlToMediaAddress;
+    private String stirShakenProfile;
+    private String codecPrefsOutgoingOffer;
+    private Boolean suppressMohOnSendOnly;
+    private String geolocIncomingCallProfile;
+    private Boolean allowUnauthenticatedOptions;
+    private String stirShaken;
 
     public int getMaxVideoStreams() {
         return maxVideoStreams;
@@ -454,7 +473,7 @@ public class EndpointDetail extends ResponseEvent {
         this.faxDetect = faxDetect;
     }
 
-    public Boolean getSrtpTag32() {
+    public Boolean isSrtpTag32() {
         return srtpTag32;
     }
 
@@ -1122,7 +1141,7 @@ public class EndpointDetail extends ResponseEvent {
         super(source);
     }
 
-    public Boolean getIgnore183withoutsdp() {
+    public Boolean isIgnore183withoutsdp() {
         return ignore183withoutsdp;
     }
 
@@ -1130,4 +1149,163 @@ public class EndpointDetail extends ResponseEvent {
         this.ignore183withoutsdp = ignore183withoutsdp;
     }
 
+    public String get_100rel() {
+        return _100rel;
+    }
+
+    public void set_100rel(String _100rel) {
+        this._100rel = _100rel;
+    }
+
+    public String getIncomingCallOfferPref() {
+        return incomingCallOfferPref;
+    }
+
+    public void setIncomingCallOfferPref(String incomingCallOfferPref) {
+        this.incomingCallOfferPref = incomingCallOfferPref;
+    }
+
+    public String getCodecPrefsIncomingAnswer() {
+        return codecPrefsIncomingAnswer;
+    }
+
+    public void setCodecPrefsIncomingAnswer(String codecPrefsIncomingAnswer) {
+        this.codecPrefsIncomingAnswer = codecPrefsIncomingAnswer;
+    }
+
+    public String getCodecPrefsOutgoingAnswer() {
+        return codecPrefsOutgoingAnswer;
+    }
+
+    public void setCodecPrefsOutgoingAnswer(String codecPrefsOutgoingAnswer) {
+        this.codecPrefsOutgoingAnswer = codecPrefsOutgoingAnswer;
+    }
+
+    public String getOverlapContext() {
+        return overlapContext;
+    }
+
+    public void setOverlapContext(String overlapContext) {
+        this.overlapContext = overlapContext;
+    }
+
+    public String getRedirectMethod() {
+        return redirectMethod;
+    }
+
+    public void setRedirectMethod(String redirectMethod) {
+        this.redirectMethod = redirectMethod;
+    }
+
+    public String getCodecPrefsIncomingOffer() {
+        return codecPrefsIncomingOffer;
+    }
+
+    public void setCodecPrefsIncomingOffer(String codecPrefsIncomingOffer) {
+        this.codecPrefsIncomingOffer = codecPrefsIncomingOffer;
+    }
+
+    public String getSecurityNegotiation() {
+        return securityNegotiation;
+    }
+
+    public void setSecurityNegotiation(String securityNegotiation) {
+        this.securityNegotiation = securityNegotiation;
+    }
+
+    public String getTenantId() {
+        return tenantId;
+    }
+
+    public void setTenantId(String tenantId) {
+        this.tenantId = tenantId;
+    }
+
+    public String getGeolocOutgoingCallProfile() {
+        return geolocOutgoingCallProfile;
+    }
+
+    public void setGeolocOutgoingCallProfile(String geolocOutgoingCallProfile) {
+        this.geolocOutgoingCallProfile = geolocOutgoingCallProfile;
+    }
+
+    public String getOutgoingCallOfferPref() {
+        return outgoingCallOfferPref;
+    }
+
+    public void setOutgoingCallOfferPref(String outgoingCallOfferPref) {
+        this.outgoingCallOfferPref = outgoingCallOfferPref;
+    }
+
+    public Boolean isSendAoc() {
+        return sendAoc;
+    }
+
+    public void setSendAoc(Boolean sendAoc) {
+        this.sendAoc = sendAoc;
+    }
+
+    public Boolean isSendHistoryInfo() {
+        return sendHistoryInfo;
+    }
+
+    public void setSendHistoryInfo(Boolean sendHistoryInfo) {
+        this.sendHistoryInfo = sendHistoryInfo;
+    }
+
+    public Boolean isT38BindUdpTlToMediaAddress() {
+        return t38BindUdpTlToMediaAddress;
+    }
+
+    public void setT38BindUdpTlToMediaAddress(Boolean t38BindUdpTlToMediaAddress) {
+        this.t38BindUdpTlToMediaAddress = t38BindUdpTlToMediaAddress;
+    }
+
+    public String getStirShakenProfile() {
+        return stirShakenProfile;
+    }
+
+    public void setStirShakenProfile(String stirShakenProfile) {
+        this.stirShakenProfile = stirShakenProfile;
+    }
+
+    public String getCodecPrefsOutgoingOffer() {
+        return codecPrefsOutgoingOffer;
+    }
+
+    public void setCodecPrefsOutgoingOffer(String codecPrefsOutgoingOffer) {
+        this.codecPrefsOutgoingOffer = codecPrefsOutgoingOffer;
+    }
+
+    public Boolean isSuppressMohOnSendOnly() {
+        return suppressMohOnSendOnly;
+    }
+
+    public void setSuppressMohOnSendOnly(Boolean suppressMohOnSendOnly) {
+        this.suppressMohOnSendOnly = suppressMohOnSendOnly;
+    }
+
+    public String getGeolocIncomingCallProfile() {
+        return geolocIncomingCallProfile;
+    }
+
+    public void setGeolocIncomingCallProfile(String geolocIncomingCallProfile) {
+        this.geolocIncomingCallProfile = geolocIncomingCallProfile;
+    }
+
+    public Boolean isAllowUnauthenticatedOptions() {
+        return allowUnauthenticatedOptions;
+    }
+
+    public void setAllowUnauthenticatedOptions(Boolean allowUnauthenticatedOptions) {
+        this.allowUnauthenticatedOptions = allowUnauthenticatedOptions;
+    }
+
+    public String getStirShaken() {
+        return stirShaken;
+    }
+
+    public void setStirShaken(String stirShaken) {
+        this.stirShaken = stirShaken;
+    }
 }

@@ -30,6 +30,7 @@ public class HangupRequestEvent extends AbstractChannelEvent {
     private Integer cause;
     private String language;
     private String linkedId;
+    private Integer techCause;
 
     public String getLanguage() {
         return language;
@@ -70,4 +71,11 @@ public class HangupRequestEvent extends AbstractChannelEvent {
         this.linkedId = linkedId;
     }
 
+    public Integer getTechCause() {
+        return techCause;
+    }
+
+    public void setTechCause(Integer techCause) {
+        this.techCause = techCause;
+    }
 }

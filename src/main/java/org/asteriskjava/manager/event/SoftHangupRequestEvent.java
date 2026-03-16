@@ -30,6 +30,7 @@ public class SoftHangupRequestEvent extends AbstractChannelEvent {
     private Integer cause;
     private String language;
     private String linkedId;
+    private Integer techCause;
 
     public SoftHangupRequestEvent(Object source) {
         super(source);
@@ -70,4 +71,11 @@ public class SoftHangupRequestEvent extends AbstractChannelEvent {
         this.linkedId = linkedId;
     }
 
+    public Integer getTechCause() {
+        return techCause;
+    }
+
+    public void setTechCause(Integer techCause) {
+        this.techCause = techCause;
+    }
 }

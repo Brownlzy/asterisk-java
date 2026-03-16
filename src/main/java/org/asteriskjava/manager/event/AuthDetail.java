@@ -29,6 +29,12 @@ public class AuthDetail extends ResponseEvent {
     private int nonceLifetime;
     private String authType;
     private String EndpointName;
+    private String oauthClientId;
+    private String refreshToken;
+    private String passwordDigest;
+    private String oauthSecret;
+    private String supportedAlgorithmsUac;
+    private String supportedAlgorithmsUas;
 
     public AuthDetail(Object source) {
         super(source);
@@ -114,5 +120,51 @@ public class AuthDetail extends ResponseEvent {
         EndpointName = endpointName;
     }
 
+    public String getOauthClientId() {
+        return oauthClientId;
+    }
 
+    public void setOauthClientId(String oauthClientId) {
+        this.oauthClientId = oauthClientId;
+    }
+
+    public String getSupportedAlgorithmsUas() {
+        return supportedAlgorithmsUas;
+    }
+
+    public void setSupportedAlgorithmsUas(String supportedAlgorithmsUas) {
+        this.supportedAlgorithmsUas = supportedAlgorithmsUas;
+    }
+
+    public String getSupportedAlgorithmsUac() {
+        return supportedAlgorithmsUac;
+    }
+
+    public void setSupportedAlgorithmsUac(String supportedAlgorithmsUac) {
+        this.supportedAlgorithmsUac = supportedAlgorithmsUac;
+    }
+
+    public String getOauthSecret() {
+        return oauthSecret;
+    }
+
+    public void setOauthSecret(String oauthSecret) {
+        this.oauthSecret = oauthSecret;
+    }
+
+    public String getPasswordDigest() {
+        return passwordDigest;
+    }
+
+    public void setPasswordDigest(String passwordDigest) {
+        this.passwordDigest = passwordDigest;
+    }
+
+    public String getRefreshToken() {
+        return refreshToken;
+    }
+
+    public void setRefreshToken(String refreshToken) {
+        this.refreshToken = refreshToken;
+    }
 }

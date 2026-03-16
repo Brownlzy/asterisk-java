@@ -449,6 +449,9 @@ public abstract class AbstractManagerEventListener implements ManagerEventListen
     public void handleEvent(AsyncAgiEvent event) {
     }
 
+    public void handleEvent(AuthDetail event) {
+    }
+
     public void handleEvent(ConfbridgeListCompleteEvent event) {
     }
 
